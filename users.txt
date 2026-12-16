@@ -1,0 +1,7 @@
+manju,1234,1000.0
+manju,1234,buyer
+3,3,3
+manju,1234,seller
+manju,1234,buyer
+sita,123,seller
+shyam,456,buyer

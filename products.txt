@@ -1,0 +1,2 @@
+laptop,70000,sita
+iphone 13,80000,sita
